@@ -1,0 +1,215 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex-Buy Anything</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/logo-1.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <nav>
+        <div class="nav-parent">
+            <div class="logo">
+                <img src="images/logo-1.png" alt="">
+            </div>
+            <div class="input-div">
+                <input type="text" id="searchBox" placeholder="Search in Apex">
+                <img class="search" src="images/search.svg" alt="">
+                <ul id="suggestions"></ul>
+            </div>
+            <div class="cart-icons">
+                <img src="images/fast-buy.svg" alt="">
+                <span id="cart-count">0</span>
+                <img class="cart-open" src="images/4-squares.svg" alt="">
+            </div>
+        </div>
+    </nav>
+
+
+    <div id="overlay2"></div>
+    <div class="side-bar">
+        <div class="side-logo">
+            <img src="images/logo-1.png" alt="">
+
+        </div>
+        <div class="sideBar-item">
+            <img src="images/beauty.png" alt="">
+            <p>Beauty</p>
+        </div>
+        <div class="sideBar-item">
+            <img src="images/fashion.png" alt="">
+            <p>Fashion</p>
+        </div>
+        <div class="sideBar-item">
+            <img src="images/mart.png" alt="">
+            <p>Mart</p>
+        </div>
+        <div class="sideBar-item">
+            <img src="images/flash.png" alt="">
+            <p>Flash Sale</p>
+        </div>
+        <div class="sideBar-item">
+            <img src="images/less.png" alt="">
+            <p>Under 700</p>
+        </div>
+        <div class="sideBar-item">
+            <img src="images/apex.png" alt="">
+            <p>New on Apex</p>
+        </div>
+        <div class="sideBar-item">
+            <img src="images/free delivery.png" alt="">
+            <p>Free Delivery</p>
+        </div>
+
+
+    </div>
+
+
+
+    <div class="counter">
+        <div class="slider-item">
+            <img src="images/slider1.png" alt="">
+            <img src="images/slider2.png" alt="">
+            <img src="images/slider3.png" alt="">
+            <img src="images/slider4.png" alt="">
+            <img src="images/slider5.png" alt="">
+        </div>
+    </div>
+
+
+    <div class="item-titles">
+        <div class="box">
+            <img src="images/mart.png" alt="">
+            <p>Mart</p>
+        </div>
+        <div class="line"></div>
+        <div class="box">
+            <img src="images/beauty.png" alt="">
+            <p>Beauty</p>
+        </div>
+        <div class="line"></div>
+        <div class="box">
+            <img src="images/apex.png" alt="">
+            <p>New on Apix</p>
+        </div>
+        <div class="line"></div>
+        <div class="box">
+            <img src="images/flash.png" alt="">
+            <p>Flash Sale</p>
+        </div>
+        <div class="line"></div>
+        <div class="box">
+            <img src="images/free delivery.png" alt="">
+            <p>Free Delivery</p>
+        </div>
+        <div class="line"></div>
+        <div class="box">
+            <img src="images/beauty.png" alt="">
+            <p>New on Apex</p>
+        </div>
+        <div class="line"></div>
+        <div class="box">
+            <img src="images/fashion.png" alt="">
+            <p>Fashion</p>
+        </div>
+    </div>
+
+
+    <div class="product-contaner">
+        <div class="product-box">
+            <p class="intro-word">Just For You!</p>
+
+            <div id="products-wrapper"></div>
+            <!-- <div class="products-parent">
+                <div class="product--img">
+                    <img src="images/free delivery.png" alt="">
+                </div>
+                <div class="info">
+                    <h3>Deliver safely</h3>
+                    <p>Easy to load and deliver</p>
+                    <h3>$567</h3>
+                    <p class="rating">⭐⭐⭐⭐</p>
+                </div>
+            </div> -->
+            <div class="load-btn"><button class="loadingBtn">Load More</button></div>
+        </div>
+    </div>
+
+    <div id="productDetail" style="display:none;"></div>
+
+
+
+    <div id="overlay" class="overlay" style="display: none;">
+        <div class="addingCart">
+            <p id="cartMsg"></p>
+            <button id="closeCart">✖</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-content">
+            <div class="web-intro">
+                <img class="footer-img" src="images/logo-1.png" alt="">
+                <p>Apex is the leading online marketplace in South Asia, empowering tens of thousands of sellers to
+                    connect with millions of customers. Apex provides immediate and easy access to 10 million products
+                    in more than 100+ categories and delivers more than 2 million packages every month to all corners of
+                    its countries. Apex is a mall, a marketplace and a community for its customers. It is also a
+                    university for entrepreneurs, and every month it educates more than 5,000 new sellers on e-commerce
+                    operations.</p>
+            </div>
+            <div class="features">
+                <h3>How Apex Transformed Online Shopping in Pakistan</h3>
+                <p>Apex first made waves in Pakistan’s e-commerce market after its introduction in 2012. We have since
+                    grown to become Pakistan’s largest platform for online shopping with a network spread across Asia in
+                    Pakistan, Bangladesh, Sri Lanka, Myanmar, and Apex.com.np. Our vision was to provide a safe,
+                    efficient online marketplace platform for vendors and customers across the country to come together.
+                    We started off exclusively as an online fashion retail platform and over the years expanded to
+                    become a complete one-stop solution.</p>
+            </div>
+            <div class="flags">
+                <h3>Apex International</h3>
+                <div class="wrap">
+                    <div class="flag-items">
+                        <img src="images/pakistan.jpg" alt="">
+                        <p>Pakistan</p>
+                    </div>
+                    <div class="flag-items">
+                        <img src="images/srilanka.png" alt="">
+                        <p>Srilanka</p>
+                    </div>
+                    <div class="flag-items">
+                        <img src="images/nepal.png" alt="">
+                        <p>Nepal</p>
+                    </div>
+                    <div class="flag-items">
+                        <img src="images/banladash.jpg" alt="">
+                        <p>Bangladesh</p>
+                    </div>
+                    <div class="flag-items">
+                        <img src="images/afg.jpg" alt="">
+                        <p>Afganistan</p>
+                    </div>
+                </div>
+
+                <div class="social-info">
+                    <h4>Follow Us</h4>
+                    <img src="images/facebook.png" alt="">
+                    <img src="images/x.png" alt="">
+                    <img src="images/instagram.jpg" alt="">
+                    <img src="images/youtube.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
